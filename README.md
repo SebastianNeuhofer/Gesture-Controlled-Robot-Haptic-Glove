@@ -13,7 +13,7 @@ The motivation was remote handling in places that are dangerous for people.
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=JQKarlmI2rI">
-    <img src="https://img.youtube.com/vi/JQKarlmI2rI/maxresdefault.jpg" width="80%" alt="Video: the robot gripper being controlled with the haptic glove">
+    <img src="images/video_thumbnail.jpg" width="80%" alt="Video: wearing the haptic glove in front of the robot arm">
   </a>
   <br>
   <b>▶ <a href="https://www.youtube.com/watch?v=JQKarlmI2rI">Watch the project video on YouTube</a></b> (German, produced by TÜV AUSTRIA for the TÜV AUSTRIA Science Award)
