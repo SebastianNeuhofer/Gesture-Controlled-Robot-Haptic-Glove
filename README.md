@@ -1,6 +1,6 @@
 # Gesture-Controlled Mobile Robot with Haptic Feedback Glove
 
-Diploma thesis project (*Diplomarbeit*) at **HTL Salzburg, Department of Electrical Engineering**, school year 2019/20, completed in April 2020. **B&R Industrial Automation** was the cooperation partner. A team of four students built it.
+Diploma thesis project (*Diplomarbeit*) at the **Higher Technical College (HTL) Salzburg, Department of Electrical Engineering**, school year 2019/20, completed in April 2020. **B&R Industrial Automation** was the cooperation partner. A team of four students built it.
 
 The goal was a **teleoperation system**: a mobile robot with a 5-axis arm and a bionic five-finger gripper. The operator controls it with a **sensor glove** in real time:
 - When the operator moves their hand, the arm or the chassis follows.
