@@ -9,6 +9,16 @@ The goal was a **teleoperation system**: a mobile robot with a 5-axis arm and a 
 
 The motivation was remote handling in places that are dangerous for people.
 
+## Video
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=JQKarlmI2rI">
+    <img src="https://img.youtube.com/vi/JQKarlmI2rI/maxresdefault.jpg" width="80%" alt="Video: the robot gripper being controlled with the haptic glove">
+  </a>
+  <br>
+  <b>▶ <a href="https://www.youtube.com/watch?v=JQKarlmI2rI">Watch the project video on YouTube</a></b> (German, produced by TÜV AUSTRIA for the TÜV AUSTRIA Science Award)
+</p>
+
 <p align="center">
   <img src="images/system_cad.jpg" height="380" alt="CAD model of the complete system: mobile robot with arm and gripper, and the haptic glove">
   <img src="images/glove_flex_sensors.jpg" height="300" alt="Glove back plate with flex sensors">
